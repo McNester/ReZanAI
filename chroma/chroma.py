@@ -77,7 +77,7 @@ def initialize_collection(force_reload=False):
         return
     
     # Load document file
-    json_file = "minsky_docs.json"
+    json_file = "constitution_docs.json"
     if not os.path.exists(json_file):
         print(f"Document file {json_file} not found. Skipping initialization.")
         return
